@@ -1,4 +1,4 @@
-# State-of-the-art: Property Development Prediction
+# State-of-the-art
 
 ## Final product concept
 The target is to make a usable application with respect to the scope. For this reason, the most important aspect would be on providing the user with a GUI to input the data for the main algorithm through a simple and intuitive single-page web interface.
