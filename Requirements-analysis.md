@@ -1,5 +1,5 @@
 # Main purpose
-* The application is meant to be used to view the possible evolution of a given urban area
+* The application is meant to be used to view the possible evolution of a given urban area in a future year
 
 # Users, stakeholders
 * This application is not meant with a production environment in mind; However, it should be accessible to anyone
