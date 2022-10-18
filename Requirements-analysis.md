@@ -1,0 +1,17 @@
+# Main purpose
+* The application is meant to be used to view the possible evolution of a given urban area
+
+# Users, stakeholders
+* This application is not meant with a production environment in mind; However, it should be accessible to anyone
+
+# Requirements
+
+## Main functional requirements
+* The application should provide an intuitive UI for the user to choose a location where he wants to view the possible evolution; Possible UI elements:
+  * Map to pick the location
+  * Slider to choose the future year
+  * Image slot to display the evolved area
+
+## Side functional requirements
+* The application could also provide estimative prices for the given areas
+* The application could also provide a module to retain the user's results
