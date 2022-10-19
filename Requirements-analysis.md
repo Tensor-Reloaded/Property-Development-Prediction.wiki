@@ -18,3 +18,6 @@
 
 # Risk assessment
 [State-of-the-art: Risk assessment](https://github.com/Tensor-Reloaded/Property-Development-Prediction/wiki/State-of-the-art#risk-assessment)
+
+# Machine learning considerations
+* We could take into account the traffic hotspots to determine busy (usually central) places, which would define the core of an urban settlement; This way, we could better determine in which directions the city would expand, and maybe even adapt prices
