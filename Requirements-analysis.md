@@ -15,3 +15,6 @@
 ## Side functional requirements
 * The application could also provide estimative prices for the given areas
 * The application could also provide a module to retain the user's results
+
+# Risk assessment
+[State-of-the-art: Risk assessment](https://github.com/Tensor-Reloaded/Property-Development-Prediction/wiki/State-of-the-art#risk-assessment)
