@@ -29,7 +29,7 @@
 
 # Tudor C
 ## Component
-![image](https://user-images.githubusercontent.com/61276528/196604029-8a4c4d47-fb58-4be6-b547-c157a55251a1.png)
+![image](https://raw.githubusercontent.com/Tensor-Reloaded/Property-Development-Prediction/devel/work/lab3/diagrams/Diagrama_Component_CraciunT.drawio.png)
 
 ## Communication
 ![image](https://user-images.githubusercontent.com/61276528/196604048-b8abfa5e-630c-46d4-8855-20a7e7ef4c32.png)
